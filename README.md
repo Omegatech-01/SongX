@@ -1,11 +1,21 @@
-<div align="center">
+# SongX
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**SongX** — Created by *Omegatech the honored one*, dedicated to the *honored clan*. 
 
-  <h1>Built with AI Studio</h2>
+The ultimate, high-fidelity experience for streaming and downloading your favorite tracks and cinematic masterpieces.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+---
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 🚀 Features
+- **Cinematic Streaming**: High-quality video and audio streaming.
+- **Robust Downloads**: Secure and fast downloads for offline enjoyment.
+- **Anime-Inspired UI**: Sleek, modern, and high-performance interface.
 
-</div>
+---
+
+## 🎥 Preview & Connect
+Preview the web application: [SongX.omegatech.app](https://SongX.omegatech.app)
+
+![Live Demo](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG13a2phcHZ3ZzJqf6rc6m5xix/giphy.gif)
+
+Check out the project: [Omegatech-01/SongX](https://github.com/Omegatech-01/SongX)
